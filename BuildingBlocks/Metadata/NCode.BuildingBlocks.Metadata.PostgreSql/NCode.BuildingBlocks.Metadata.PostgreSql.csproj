@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>NCode.Metadata.PostgreSql</RootNamespace>
+
+    <!-- NuGet metadata -->
+    <PackageId>NCode.BuildingBlocks.Metadata.PostgreSql</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>NCode</Authors>
+    <Company>NCode</Company>
+    <Product>NCode Building Blocks - Metadata PostgreSQL</Product>
+    <Description>
+      PostgreSQL schema migration and metadata storage for the metadata-driven schema
+      system. Diffs the IR against the live database and emits CREATE/ALTER statements,
+      and persists module metadata in normalized tables, using raw ADO.NET (Npgsql).
+    </Description>
+
+    <!-- Quality -->
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NCode.BuildingBlocks.Metadata.Abstractions\NCode.BuildingBlocks.Metadata.Abstractions.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.8" />
+    <PackageReference Include="Npgsql" Version="10.0.2" />
+  </ItemGroup>
+
+</Project>

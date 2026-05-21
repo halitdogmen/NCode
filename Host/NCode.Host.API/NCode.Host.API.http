@@ -1,0 +1,6 @@
+@NCode.Host.API_HostAddress = http://localhost:5109
+
+GET {{NCode.Host.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

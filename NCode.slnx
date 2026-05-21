@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/BuildingBlocks/" />
+  <Folder Name="/BuildingBlocks/Metadata/">
+    <Project Path="BuildingBlocks/Metadata/NCode.BuildingBlocks.Metadata.Abstractions/NCode.BuildingBlocks.Metadata.Abstractions.csproj" />
+    <Project Path="BuildingBlocks/Metadata/NCode.BuildingBlocks.Metadata/NCode.BuildingBlocks.Metadata.csproj" />
+    <Project Path="BuildingBlocks/Metadata/NCode.BuildingBlocks.Metadata.EntityFrameworkCore/NCode.BuildingBlocks.Metadata.EntityFrameworkCore.csproj" />
+    <Project Path="BuildingBlocks/Metadata/NCode.BuildingBlocks.Metadata.Sqlite/NCode.BuildingBlocks.Metadata.Sqlite.csproj" />
+    <Project Path="BuildingBlocks/Metadata/NCode.BuildingBlocks.Metadata.SqlServer/NCode.BuildingBlocks.Metadata.SqlServer.csproj" />
+    <Project Path="BuildingBlocks/Metadata/NCode.BuildingBlocks.Metadata.PostgreSql/NCode.BuildingBlocks.Metadata.PostgreSql.csproj" />
+    <Project Path="BuildingBlocks/Metadata/NCode.BuildingBlocks.Metadata.DependencyInjection/NCode.BuildingBlocks.Metadata.DependencyInjection.csproj" />
+  </Folder>
+  <Folder Name="/BuildingBlocks/Metadata/Tests/">
+    <Project Path="BuildingBlocks/Metadata/Tests/NCode.BuildingBlocks.Metadata.Tests/NCode.BuildingBlocks.Metadata.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Host/">
+    <Project Path="Host/NCode.Host.API/NCode.Host.API.csproj" />
+  </Folder>
+</Solution>

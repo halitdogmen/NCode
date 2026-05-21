@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>NCode.Metadata.EntityFrameworkCore</RootNamespace>
+
+    <!-- NuGet metadata -->
+    <PackageId>NCode.BuildingBlocks.Metadata.EntityFrameworkCore</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>NCode</Authors>
+    <Company>NCode</Company>
+    <Product>NCode Building Blocks - Metadata EF Core</Product>
+    <Description>
+      Entity Framework Core integration for the metadata-driven schema system:
+      the EF-based IFilterCompiler implementation and the DynamicDbContext that
+      maps IR entities onto shared-type entities. Provider-agnostic (no SQL
+      provider package is referenced).
+    </Description>
+
+    <!-- Quality -->
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.8" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NCode.BuildingBlocks.Metadata.Abstractions\NCode.BuildingBlocks.Metadata.Abstractions.csproj" />
+  </ItemGroup>
+
+</Project>

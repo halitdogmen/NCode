@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>NCode.Metadata.DependencyInjection</RootNamespace>
+
+    <!-- NuGet metadata -->
+    <PackageId>NCode.BuildingBlocks.Metadata.DependencyInjection</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>NCode</Authors>
+    <Company>NCode</Company>
+    <Product>NCode Building Blocks - Metadata DI Bundle</Product>
+    <Description>
+      Configuration-driven composition for the metadata system. Bundles the publishing
+      core, the EF Core filter compiler, and all providers (SQLite, SQL Server, PostgreSQL),
+      and selects one at runtime from configuration. Referencing this package pulls in all
+      three database drivers; reference a single provider directly to avoid that.
+    </Description>
+
+    <!-- Quality -->
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NCode.BuildingBlocks.Metadata\NCode.BuildingBlocks.Metadata.csproj" />
+    <ProjectReference Include="..\NCode.BuildingBlocks.Metadata.EntityFrameworkCore\NCode.BuildingBlocks.Metadata.EntityFrameworkCore.csproj" />
+    <ProjectReference Include="..\NCode.BuildingBlocks.Metadata.Sqlite\NCode.BuildingBlocks.Metadata.Sqlite.csproj" />
+    <ProjectReference Include="..\NCode.BuildingBlocks.Metadata.SqlServer\NCode.BuildingBlocks.Metadata.SqlServer.csproj" />
+    <ProjectReference Include="..\NCode.BuildingBlocks.Metadata.PostgreSql\NCode.BuildingBlocks.Metadata.PostgreSql.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.8" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.8" />
+  </ItemGroup>
+
+</Project>

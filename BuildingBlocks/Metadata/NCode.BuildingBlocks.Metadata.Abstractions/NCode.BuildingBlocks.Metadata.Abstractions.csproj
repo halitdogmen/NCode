@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>NCode.Metadata.Abstractions</RootNamespace>
+
+    <!-- NuGet metadata -->
+    <PackageId>NCode.BuildingBlocks.Metadata.Abstractions</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>NCode</Authors>
+    <Company>NCode</Company>
+    <Product>NCode Building Blocks - Metadata Abstractions</Product>
+    <Description>
+      Provider-agnostic contracts for the metadata-driven schema system:
+      raw metadata records, the resolved intermediate representation (IR),
+      the immutable RuntimePackage, atomic PackageHost, and the IFilterCompiler
+      abstraction, plus the module/draft-publish contracts. Depends only on Semver.
+    </Description>
+
+    <!-- Quality -->
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Semver" Version="3.0.0" />
+  </ItemGroup>
+
+</Project>
